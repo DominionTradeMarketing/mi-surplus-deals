@@ -1,14 +1,18 @@
-# MI surplus shortlist — 2026-11-30T04:32+00:00 UTC
-609 candidates from 3489 Michigan listings (62 server/PC parts, listed first)
+# MI surplus shortlist — 2026-12-01T12:19+00:00 UTC
+609 candidates from 3498 Michigan listings (63 server/PC parts, listed first)
 
-- **Pr. Japanese Stainless Floral Salad Servers 11"** — $0 — 1d 21h 14m — server_pc — HiBid
+- **Pr. Japanese Stainless Floral Salad Servers 11"** — $4 — 13h 26m — server_pc — HiBid
   https://hibid.com/michigan/lot/333055356/pr--japanese-stainless-floral-salad-servers-11-
-- **NOS Tripp-Lite battery backup in box.** — $5 — 3d 31m — server_pc — HiBid
+- **NOS Tripp-Lite battery backup in box.** — $5 — 1d 16h 44m — server_pc — HiBid
   https://hibid.com/michigan/lot/332976562/nos-tripp-lite-battery-backup-in-box-
-- **ROGERS SILVERPLATED LASAGNA SERVER SPATULA** — ? — closes/opens 12/03/2026 — server_pc — HiBid — NEW
+- **ROGERS SILVERPLATED LASAGNA SERVER SPATULA** — ? — closes/opens 12/03/2026 — server_pc — HiBid
   https://hibid.com/michigan/lot/333714353/rogers-silverplated-lasagna-server-spatula
-- **Large Divided Oval Buffet Server** — $3 — 3d 20h 6m — server_pc — HiBid
+- **Large Divided Oval Buffet Server** — $3 — 2d 12h 18m — server_pc — HiBid
   https://hibid.com/michigan/lot/331788051/large-divided-oval-buffet-server
+- **Lowell Server Premium 3U Drawer L18-195 Black *New*** — $150 — buy now — server_pc — MSU Surplus Store — NEW
+  https://msusurplusstore.com/products/lowell-server-premium-3u-drawer-l18-195-black-new
+- **Lowell Server Premium 3U Utility Drawer UDP314** — $175 — buy now — server_pc — MSU Surplus Store — NEW
+  https://msusurplusstore.com/products/lowell-server-premium-3u-utility-drawer-udp314
 - **NVIDIA Quadro K620 2GB DDR3 Video Graphics Card** — $10 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/nvidia-quadro-k620-2gb-ddr3-video-graphics-card
 - **Viprion F5 Networks 2250 F5-VPR-LTM-B2250 400-0039-02 64GB RAM No SSD #4** — $375 — buy now — server_pc — MSU Surplus Store
@@ -53,8 +57,6 @@
   https://msusurplusstore.com/products/32gb-ssd-msata-solid-state-drive-1
 - **Dell Desktop i5 12th Gen 16GB RAM with Windows 11 Pro** — $325 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/dell-desktop-i5-12th-gen-16gb-ram-with-windows-11-pro
-- **Dell Desktop i7 11th Gen 16GB RAM with Windows 11 Pro** — $325 — buy now — server_pc — MSU Surplus Store
-  https://msusurplusstore.com/products/dell-desktop-i7-11th-gen-16gb-ram-with-windows-11-pro
 - **HP AF002A 10642 G2 SHOCK Universal Server Rack** — $400 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/sony-cfd-444-3-piece-portable-stereo-boombox-copy
 - **Dell PowerEdge R320 Server #12 *No HDD No RAM*** — $35 — buy now — server_pc — MSU Surplus Store
@@ -63,8 +65,6 @@
   https://msusurplusstore.com/products/kingston-32gb-2rx4-pc4-2666v-rb2-12-ddr4-registered-ram
 - **16GB 2Rx4 PC4-DDR4-2133 ECC Registered RAM** — $70 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/16gb-2rx4-pc4-17000-ddr4-2133-ecc-registered-ram
-- **Dell Precision 3630 i5 9th Gen 8GB DDR4 RAM *No HDD*** — $110 — buy now — server_pc — MSU Surplus Store
-  https://msusurplusstore.com/products/dell-precision-3630-i5-9th-gen-8gb-ram-no-hdd
 - **Dell PowerEdge R630 Server #13** — $175 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/dell-poweredge-r630-server-13
 - **Dell PowerEdge R630 Server #14** — $175 — buy now — server_pc — MSU Surplus Store
@@ -125,231 +125,221 @@
   https://msusurplusstore.com/products/dell-desktop-mff-i5-9th-gen-16gb-ram-with-windows-11-pro-with-wireless
 - **Cisco Catalyst 9120AXI-B Wireless Access Point *Recovery Mode*** — $56 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/cisco-catalyst-9120axi-b-wireless-access-point-recovery-mode
-- **Tandem axle double reel cable trailer** — $500 — 11 hours 57 mins — vehicles — Public Surplus
-  https://www.publicsurplus.com/sms/auction/view?auc=4134999
-- **1950s buddy L ATLAS VAN** — $160 — 18h 34m — vehicles — HiBid
-  https://hibid.com/michigan/lot/331128926/1950s-buddy-l-atlas-van
-- **Antique cast iron deliver van marked champion on** — $11 — 19h 8m — vehicles — HiBid
-  https://hibid.com/michigan/lot/331129203/antique-cast-iron-deliver-van-marked-champion-on
-- **First Gear 1957 Atlas International R-200 Moving** — $19 — 19h 11m — vehicles — HiBid
-  https://hibid.com/michigan/lot/331129234/first-gear-1957-atlas-international-r-200-moving
-- **Husky 3/8" Air Compressor Hose** — ? — closes/opens 11/30/2026 — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/333390941/husky-3-8--air-compressor-hose
-- **Lot of 5 DeWalt Trigger Clamps** — ? — closes/opens 11/30/2026 — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/333390949/lot-of-5-dewalt-trigger-clamps
-- **Samsung 23 Inch LED TV Mount Not Included** — ? — closes/opens 11/30/2026 — electronics — HiBid — NEW
-  https://hibid.com/michigan/lot/333696067/samsung-23-inch-led-tv-mount-not-included
-- **Samsung 32-inch Smart LED TV UN32N5300** — ? — closes/opens 11/30/2026 — electronics — HiBid
-  https://hibid.com/michigan/lot/333390684/samsung-32-inch-smart-led-tv-un32n5300
-- **Greyhound van lines inc glass advertising Trey** — $3 — 19h 32m — vehicles — HiBid
-  https://hibid.com/michigan/lot/331129424/greyhound-van-lines-inc-glass-advertising-trey
-- **Matchbox yesteryear model #1 steam tractor** — $4 — 19h 43m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/331129523/matchbox-yesteryear-model--1-steam-tractor
-- **First gear 1957 international R-200 Atlas moving** — $19 — 20h 33m — vehicles — HiBid
-  https://hibid.com/michigan/lot/331129951/first-gear-1957-international-r-200-atlas-moving
-- **Cast aluminum fruehauf Smith -miller inc trailer** — $44 — 20h 36m — vehicles — HiBid
-  https://hibid.com/michigan/lot/331129979/cast-aluminum-fruehauf-smith--miller-inc-trailer
-- **Vtg Citizen M329 Mark Ii Lcd Color Video Monitor** — $0 — 20h 42m — electronics — HiBid
-  https://hibid.com/michigan/lot/332316352/vtg-citizen-m329-mark-ii-lcd-color-video-monitor
-- **Vtg Muntz Tv, Inc. 17-tube Television Console** — $0 — 20h 42m — electronics — HiBid
-  https://hibid.com/michigan/lot/332316351/vtg-muntz-tv--inc--17-tube-television-console
-- **Vintage International D-2 Pickup** — $0 — 22h 43m — vehicles — HiBid
-  https://hibid.com/michigan/lot/331629657/vintage-international-d-2-pickup
-- **1993 Pickup Fire Truck Model w/ Box** — $3 — 1d 19h 29m — vehicles — HiBid
+- **ASUS NVIDIA GeForce GT 730 2GB PCI Express Video Graphics Card** — $30 — buy now — server_pc — MSU Surplus Store
+  https://msusurplusstore.com/products/aus-geforce-gt-730
+- **1993 Pickup Fire Truck Model w/ Box** — $3 — 11h 41m — vehicles — HiBid
   https://hibid.com/michigan/lot/329643529/1993-pickup-fire-truck-model-w--box
-- **PowerStroke 1700 PSI Electric Pressure Washer** — $17 — 1d 19h 31m — tools_equipment — HiBid
+- **PowerStroke 1700 PSI Electric Pressure Washer** — $17 — 11h 43m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/329643542/powerstroke-1700-psi-electric-pressure-washer
-- **Assorted Mechanics Sockets Craftsman Fleet & More** — $4 — 1d 19h 36m — tools_equipment — HiBid
+- **Assorted Mechanics Sockets Craftsman Fleet & More** — $4 — 11h 48m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/333054766/assorted-mechanics-sockets-craftsman-fleet-and-more
-- **Generac 3500XL Generator, Good Compression** — $26 — 1d 19h 44m — tools_equipment — HiBid
+- **Generac 3500XL Generator, Good Compression** — $26 — 11h 56m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/330950397/generac-3500xl-generator--good-compression
-- **Vintage Block Plane & Concrete Groover Tool Lot** — $0 — 1d 19h 48m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/333054839/vintage-block-plane-and-concrete-groover-tool-lot
-- **(2) BREYER WESTERN PALOMINOS W/ SNAP ON SADDLES** — $20 — 1d 20h 10m — tools_equipment — HiBid
+- **(2) BREYER WESTERN PALOMINOS W/ SNAP ON SADDLES** — $20 — 12h 22m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332101634/-2--breyer-western-palominos-w--snap-on-saddles
-- **HP 1740 17-Inch LCD Monitor** — $0 — 1d 20h 16m — electronics — HiBid
-  https://hibid.com/michigan/lot/333243050/hp-1740-17-inch-lcd-monitor
-- **Midland Walkie-Talkies & Eagle Explorer GPS Lot** — $4 — 1d 20h 35m — vehicles — HiBid
+- **Midland Walkie-Talkies & Eagle Explorer GPS Lot** — $4 — 12h 47m — vehicles — HiBid
   https://hibid.com/michigan/lot/333055123/midland-walkie-talkies-and-eagle-explorer-gps-lot
-- **KODAK EASY SHARE PRINTER DOCK SERIES 3 STATION** — $0 — 1d 20h 40m — electronics — HiBid — NEW
-  https://hibid.com/michigan/lot/333243097/kodak-easy-share-printer-dock-series-3-station
-- **MILWAUKEE CASKET CO. ADVERTISING BAR TOOL** — $2 — 1d 20h 43m — tools_equipment — HiBid
+- **MILWAUKEE CASKET CO. ADVERTISING BAR TOOL** — $5 — 12h 56m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332101914/milwaukee-casket-co--advertising-bar-tool
-- **LG Flatron L1942T 19 in Monitor** — $0 — 1d 20h 54m — electronics — HiBid
-  https://hibid.com/michigan/lot/333243126/lg-flatron-l1942t-19-in-monitor
-- **Dell 1707FP LCD Monitor 17 in** — $0 — 1d 21h — electronics — HiBid
-  https://hibid.com/michigan/lot/333243140/dell-1707fp-lcd-monitor-17-in
-- **Dell 17-inch LCD computer monitor** — $0 — 1d 21h 1m — electronics — HiBid
-  https://hibid.com/michigan/lot/333243141/dell-17-inch-lcd-computer-monitor
-- **YMCA POLLIWOG, MILWAUKEE BOWLING & MORE PATCHES** — $2 — 1d 21h 16m — tools_equipment — HiBid
+- **HP 1740 17-Inch LCD Monitor** — $0 — 13h 11m — electronics — HiBid
+  https://hibid.com/michigan/lot/333243050/hp-1740-17-inch-lcd-monitor
+- **YMCA POLLIWOG, MILWAUKEE BOWLING & MORE PATCHES** — $2 — 13h 28m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332102140/ymca-polliwog--milwaukee-bowling-and-more-patches
-- **Cast Iron Surface Plate 18" x 15" x 3" H** — $4 — 1d 21h 45m — electronics — HiBid
-  https://hibid.com/michigan/lot/333055539/cast-iron-surface-plate-18--x-15--x-3--h
-- **TRAILER JACK MODEL 2000 SERIES** — $8 — 1d 22h 1m — vehicles — HiBid
+- **LG Flatron L1942T 19 in Monitor** — $0 — 13h 49m — electronics — HiBid
+  https://hibid.com/michigan/lot/333243126/lg-flatron-l1942t-19-in-monitor
+- **Dell 1707FP LCD Monitor 17 in** — $0 — 13h 55m — electronics — HiBid
+  https://hibid.com/michigan/lot/333243140/dell-1707fp-lcd-monitor-17-in
+- **Dell 17-inch LCD computer monitor** — $0 — 13h 56m — electronics — HiBid
+  https://hibid.com/michigan/lot/333243141/dell-17-inch-lcd-computer-monitor
+- **TRAILER JACK MODEL 2000 SERIES** — $18 — 14h 14m — vehicles — HiBid
   https://hibid.com/michigan/lot/332102416/trailer-jack-model-2000-series
-- **Tupperware Get Togethers Rectangular Server Tray** — $0 — 1d 22h 34m — electronics — HiBid
+- **Antique Spiral Push Drill Hand Tool 11"** — $0 — 14h 24m — tools_equipment — HiBid — NEW
+  https://hibid.com/michigan/lot/333055702/antique-spiral-push-drill-hand-tool-11-
+- **Tupperware Get Togethers Rectangular Server Tray** — $0 — 14h 46m — electronics — HiBid
   https://hibid.com/michigan/lot/333055837/tupperware-get-togethers-rectangular-server-tray
-- **E3) IPhone 5 Otter Cover** — $0 — 1d 23h 56m — electronics — HiBid
-  https://hibid.com/michigan/lot/333013484/e3--iphone-5-otter-cover
-- **2018 Chevrolet Tahoe** — $575 — 2 days 15 hours — vehicles — Public Surplus
+- **2018 Chevrolet Tahoe** — $575 — 1 day 7 hours — vehicles — Public Surplus
   https://www.publicsurplus.com/sms/auction/view?auc=4131876
-- **Jenny Model K 1HP Air Compressor** — $100 — 2 days 15 hours — tools_equipment — Public Surplus
+- **Jenny Model K 1HP Air Compressor** — $100 — 1 day 7 hours — tools_equipment — Public Surplus
   https://www.publicsurplus.com/sms/auction/view?auc=4132167
-- **General Electric Safety Disconnect Switch & More** — $0 — 2d 18h 41m — electronics — HiBid
+- **General Electric Safety Disconnect Switch & More** — $0 — 1d 10h 53m — electronics — HiBid
   https://hibid.com/michigan/lot/332449153/general-electric-safety-disconnect-switch-and-more
-- **New In Box HP E24 G5 Diagonal FHD Monitor** — $9 — 2d 19h 17m — electronics — HiBid
+- **New In Box HP E24 G5 Diagonal FHD Monitor** — $9 — 1d 11h 30m — electronics — HiBid
   https://hibid.com/michigan/lot/332449380/new-in-box-hp-e24-g5-diagonal-fhd-monitor
-- **Motorcycle Storage Trailer** — $20 — 2d 19h 28m — vehicles — HiBid
+- **Motorcycle Storage Trailer** — $22 — 1d 11h 40m — vehicles — HiBid
   https://hibid.com/michigan/lot/332211384/motorcycle-storage-trailer
-- **John Deere 400 Lawn Tractor** — $190 — 2d 19h 28m — tools_equipment — HiBid
+- **John Deere 400 Lawn Tractor** — $225 — 1d 11h 40m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332211387/john-deere-400-lawn-tractor
-- **Rand 5Hp Air Compressor** — $110 — 2d 19h 28m — tools_equipment — HiBid
+- **Rand 5Hp Air Compressor** — $110 — 1d 11h 40m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332211388/rand-5hp-air-compressor
-- **Motorcycle Transport Trailer** — $29 — 2d 19h 29m — vehicles — HiBid
+- **Motorcycle Transport Trailer** — $30 — 1d 11h 41m — vehicles — HiBid
   https://hibid.com/michigan/lot/332211391/motorcycle-transport-trailer
 - **2 H50 50W Plastic Welder Hot Stapler Kits Yellow** — ? — closes/opens 12/02/2026 — tools_equipment — HiBid
   https://hibid.com/michigan/lot/333089112/2-h50-50w-plastic-welder-hot-stapler-kits-yellow
 - **EGO Power+ 530 CFM Cordless Electric Leaf Blower** — ? — closes/opens 12/02/2026 — tools_equipment — HiBid
   https://hibid.com/michigan/lot/333088938/ego-power--530-cfm-cordless-electric-leaf-blower
-- **Vintage Hand Tool Collection & Metal Box** — $4 — 2d 19h 36m — tools_equipment — HiBid — NEW
-  https://hibid.com/michigan/lot/333244015/vintage-hand-tool-collection-and-metal-box
-- **Vintage Hand Crank Drill** — $0 — 2d 19h 37m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/333244017/vintage-hand-crank-drill
-- **Set of 11 Japanese Printer Cleaning Rollers NIB** — $0 — 2d 19h 37m — electronics — HiBid
-  https://hibid.com/michigan/lot/331108316/set-of-11-japanese-printer-cleaning-rollers-nib
-- **LCD Laptop Screen New** — $0 — 2d 19h 40m — electronics — HiBid
+- **LCD Laptop Screen New** — $0 — 1d 11h 53m — electronics — HiBid
   https://hibid.com/michigan/lot/331108327/lcd-laptop-screen-new
-- **Sony Sound Sensor Nursey Monitor & More** — $0 — 2d 19h 49m — electronics — HiBid
+- **Sony Sound Sensor Nursey Monitor & More** — $0 — 1d 12h 1m — electronics — HiBid
   https://hibid.com/michigan/lot/332449569/sony-sound-sensor-nursey-monitor-and-more
-- **Van Dell Sterling Gold Filled Brooch Pin** — $0 — 2d 19h 51m — vehicles — HiBid
-  https://hibid.com/michigan/lot/332683984/van-dell-sterling-gold-filled-brooch-pin
-- **Red Pickup Truck w/ Christmas Tree Figure** — $0 — 2d 19h 52m — vehicles — HiBid
+- **Red Pickup Truck w/ Christmas Tree Figure** — $0 — 1d 12h 4m — vehicles — HiBid
   https://hibid.com/michigan/lot/330810480/red-pickup-truck-w--christmas-tree-figure
-- **Insignia NS-LDVD32Q-10A LCD TV/DVD Combo** — $0 — 2d 19h 54m — electronics — HiBid
-  https://hibid.com/michigan/lot/333244071/insignia-ns-ldvd32q-10a-lcd-tv-dvd-combo
-- **Computer Accessory and Electronics Lot** — $0 — 2d 20h 8m — electronics — HiBid
-  https://hibid.com/michigan/lot/333240728/computer-accessory-and-electronics-lot
-- **Qty 2 Ceramic Pickup Truck Planters** — $0 — 2d 20h 9m — vehicles — HiBid
+- **Van Dell Sterling Gold Filled Brooch Pin** — $3 — 1d 12h 4m — vehicles — HiBid
+  https://hibid.com/michigan/lot/332683984/van-dell-sterling-gold-filled-brooch-pin
+- **Vizio D24f-G1 24-inch Smart LED TV** — $0 — 1d 12h 6m — electronics — HiBid
+  https://hibid.com/michigan/lot/333244070/vizio-d24f-g1-24-inch-smart-led-tv
+- **Vintage Hand Tool Assortment in Tray** — $0 — 1d 12h 8m — tools_equipment — HiBid — NEW
+  https://hibid.com/michigan/lot/333244074/vintage-hand-tool-assortment-in-tray
+- **Samsung Tv, Naxa Tv** — $2 — 1d 12h 10m — electronics — HiBid
+  https://hibid.com/michigan/lot/332211571/samsung-tv--naxa-tv
+- **Antique Wooden Bow Saw Log Saw Primitive** — $0 — 1d 12h 12m — tools_equipment — HiBid
+  https://hibid.com/michigan/lot/330446493/antique-wooden-bow-saw-log-saw-primitive
+- **Qty 2 Ceramic Pickup Truck Planters** — $0 — 1d 12h 21m — vehicles — HiBid
   https://hibid.com/michigan/lot/331306389/qty-2-ceramic-pickup-truck-planters
-- **Dell P2719H Monitor** — $6 — 2d 20h 13m — electronics — HiBid
+- **Computer Accessory and Electronics Lot** — $0 — 1d 12h 21m — electronics — HiBid
+  https://hibid.com/michigan/lot/333240728/computer-accessory-and-electronics-lot
+- **Dell P2719H Monitor** — $6 — 1d 12h 26m — electronics — HiBid
   https://hibid.com/michigan/lot/332449717/dell-p2719h-monitor
-- **Carry-On Trailer Hitchpacker 20X60HP** — $4 — 2d 20h 16m — vehicles — HiBid
+- **Carry-On Trailer Hitchpacker 20X60HP** — $7 — 1d 12h 29m — vehicles — HiBid
   https://hibid.com/michigan/lot/330673599/carry-on-trailer-hitchpacker-20x60hp
-- **Mohawk 1000 Pressure Washer** — $0 — 2d 20h 26m — tools_equipment — HiBid
+- **Mohawk 1000 Pressure Washer** — $0 — 1d 12h 38m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332211741/mohawk-1000-pressure-washer
-- **Snap On Toolbox** — $25 — 2d 20h 29m — tools_equipment — HiBid
+- **Snap On Toolbox** — $30 — 1d 12h 41m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332211760/snap-on-toolbox
-- **Air Compressor Tank** — $7 — 2d 20h 30m — tools_equipment — HiBid
+- **Air Compressor Tank** — $7 — 1d 12h 43m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332211767/air-compressor-tank
-- **Sears Air Compressor and Paint Sprayer** — $3 — 2d 20h 32m — tools_equipment — HiBid
+- **Sears Air Compressor and Paint Sprayer** — $3 — 1d 12h 44m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332211774/sears-air-compressor-and-paint-sprayer
-- **Sears Craftsman Air Compressor** — $2 — 2d 20h 36m — tools_equipment — HiBid
+- **Sears Craftsman Air Compressor** — $2 — 1d 12h 49m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332211802/sears-craftsman-air-compressor
-- **Motorcycle Tires** — $0 — 2d 20h 38m — vehicles — HiBid
+- **Motorcycle Tires** — $0 — 1d 12h 50m — vehicles — HiBid
   https://hibid.com/michigan/lot/332211808/motorcycle-tires
-- **Vtg Wagner  Paint Sprayer, Compressor+** — $0 — 2d 20h 41m — tools_equipment — HiBid
+- **Vtg Wagner  Paint Sprayer, Compressor+** — $0 — 1d 12h 54m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/328083142/vtg-wagner--paint-sprayer--compressor-
-- **1995 Chevrolet 4x4 2500 with Meyer plow. 168,910.** — $920 — 2d 20h 42m — vehicles — HiBid
-  https://hibid.com/michigan/lot/333115439/1995-chevrolet-4x4-2500-with-meyer-plow--168-910-
-- **2011 Chevrolet HHR 4-door hatchback with 193,000** — $910 — 2d 20h 42m — vehicles — HiBid
-  https://hibid.com/michigan/lot/333103200/2011-chevrolet-hhr-4-door-hatchback-with-193-000
-- **1993 Ford F250 with 1995 7.3L powerstroke sawp 5** — $610 — 2d 20h 43m — vehicles — HiBid
+- **1993 Ford F250 with 1995 7.3L powerstroke sawp 5** — $610 — 1d 12h 55m — vehicles — HiBid
   https://hibid.com/michigan/lot/333103207/1993-ford-f250-with-1995-7-3l-powerstroke-sawp-5
-- **1998 WW 18' x 8' dual axle enclosed trailer. 2** — $182 — 2d 20h 43m — vehicles — HiBid
+- **1995 Chevrolet 4x4 2500 with Meyer plow. 168,910.** — $1,475 — 1d 12h 55m — vehicles — HiBid
+  https://hibid.com/michigan/lot/333115439/1995-chevrolet-4x4-2500-with-meyer-plow--168-910-
+- **2011 Chevrolet HHR 4-door hatchback with 193,000** — $960 — 1d 12h 55m — vehicles — HiBid
+  https://hibid.com/michigan/lot/333103200/2011-chevrolet-hhr-4-door-hatchback-with-193-000
+- **1998 WW 18' x 8' dual axle enclosed trailer. 2** — $213 — 1d 12h 56m — vehicles — HiBid
   https://hibid.com/michigan/lot/333103209/1998-ww-18-x-8-dual-axle-enclosed-trailer--2
-- **8' L x 5' W Single axle utility trailer with drop** — $282 — 2d 20h 43m — vehicles — HiBid
+- **8' L x 5' W Single axle utility trailer with drop** — $340 — 1d 12h 56m — vehicles — HiBid
   https://hibid.com/michigan/lot/333103213/8-l-x-5-w-single-axle-utility-trailer-with-drop
-- **Genuine Fur Shawl- Mackenzie Furs Milwaukee** — $5 — 2d 20h 45m — tools_equipment — HiBid
+- **Genuine Fur Shawl- Mackenzie Furs Milwaukee** — $5 — 1d 12h 57m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/328083153/genuine-fur-shawl--mackenzie-furs-milwaukee
-- **Snap On Punch And Chisel Set, Metric Tool and B** — $3 — 2d 20h 57m — tools_equipment — HiBid
+- **Assortment Of Auto, Truck & Trailer Marker** — $0 — 1d 13h 2m — vehicles — HiBid — NEW
+  https://hibid.com/michigan/lot/332211883/assortment-of-auto--truck-and-trailer-marker
+- **Snap On Punch And Chisel Set, Metric Tool and B** — $3 — 1d 13h 10m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332211930/snap-on-punch-and-chisel-set--metric-tool-and-b
-- **Snap On Screw Extractor Set,Screw Extractor Set,** — $2 — 2d 20h 58m — tools_equipment — HiBid
+- **Snap On Screw Extractor Set,Screw Extractor Set,** — $6 — 1d 13h 10m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332211932/snap-on-screw-extractor-set-screw-extractor-set-
-- **Pneumatic Air Compressor Quick-Connect Fittings** — $2 — 2d 21h 6m — tools_equipment — HiBid
+- **Pneumatic Air Compressor Quick-Connect Fittings** — $2 — 1d 13h 18m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332211981/pneumatic-air-compressor-quick-connect-fittings
-- **JobSmart 125 Max Psi 5 Gal Air Compressor** — $3 — 2d 21h 12m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/332212018/jobsmart-125-max-psi-5-gal-air-compressor
-- **Flaring Tool, Pneumatic Panel Crimper** — $2 — 2d 21h 13m — tools_equipment — HiBid
+- **Flaring Tool, Pneumatic Panel Crimper** — $2 — 1d 13h 25m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332212020/flaring-tool--pneumatic-panel-crimper
-- **Trailer Cable** — $3 — 2d 21h 21m — vehicles — HiBid
+- **JobSmart 125 Max Psi 5 Gal Air Compressor** — $3 — 1d 13h 25m — tools_equipment — HiBid
+  https://hibid.com/michigan/lot/332212018/jobsmart-125-max-psi-5-gal-air-compressor
+- **Trailer Cable** — $3 — 1d 13h 34m — vehicles — HiBid
   https://hibid.com/michigan/lot/332212070/trailer-cable
-- **Ford Econoline Van Parts 1980’s** — $0 — 2d 21h 26m — vehicles — HiBid
+- **Ford Econoline Van Parts 1980’s** — $0 — 1d 13h 39m — vehicles — HiBid
   https://hibid.com/michigan/lot/332212167/ford-econoline-van-parts-1980-s
-- **Air Compressor Tank** — $0 — 2d 21h 32m — tools_equipment — HiBid
+- **Air Compressor Tank** — $0 — 1d 13h 45m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332212274/air-compressor-tank
-- **Belt Driven Air Compressor** — $0 — 2d 21h 33m — tools_equipment — HiBid
+- **Belt Driven Air Compressor** — $0 — 1d 13h 45m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332212279/belt-driven-air-compressor
-- **Cardboard fleetside pickup truck advertisement.** — $0 — 2d 21h 37m — vehicles — HiBid
+- **Cardboard fleetside pickup truck advertisement.** — $5 — 1d 13h 50m — vehicles — HiBid
   https://hibid.com/michigan/lot/332975208/cardboard-fleetside-pickup-truck-advertisement-
-- **1981 Silverado pickup advertisement. Measures:** — $0 — 2d 21h 38m — vehicles — HiBid
+- **1981 Silverado pickup advertisement. Measures:** — $5 — 1d 13h 50m — vehicles — HiBid
   https://hibid.com/michigan/lot/332975210/1981-silverado-pickup-advertisement--measures-
-- **Metal Hand Tools- Calipers, Dividers, Snap Ring** — $2 — 2d 21h 41m — tools_equipment — HiBid
+- **Metal Hand Tools- Calipers, Dividers, Snap Ring** — $2 — 1d 13h 53m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332212406/metal-hand-tools--calipers--dividers--snap-ring
-- **Truck Balls, Truck Shackles,** — $0 — 2d 21h 49m — vehicles — HiBid
+- **Truck Balls, Truck Shackles,** — $0 — 1d 14h 1m — vehicles — HiBid
   https://hibid.com/michigan/lot/332212540/truck-balls--truck-shackles-
-- **Assorted Air Compressor Hose** — $0 — 2d 21h 51m — tools_equipment — HiBid
+- **Assorted Air Compressor Hose** — $0 — 1d 14h 3m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332212576/assorted-air-compressor-hose
-- **Trailer Frame Parts** — $0 — 2d 21h 52m — vehicles — HiBid
+- **Camper Door, Door Panels(2), Van Hood** — $2 — 1d 14h 4m — vehicles — HiBid
+  https://hibid.com/michigan/lot/332212595/camper-door--door-panels-2---van-hood
+- **Trailer Frame Parts** — $0 — 1d 14h 5m — vehicles — HiBid
   https://hibid.com/michigan/lot/332212602/trailer-frame-parts
-- **Ace Lawn Mower** — $23 — 2d 21h 53m — tools_equipment — HiBid
+- **Ace Lawn Mower** — $23 — 1d 14h 6m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332212641/ace-lawn-mower
-- **Black Truck Topper** — $0 — 2d 22h 3m — vehicles — HiBid
+- **Black Truck Topper** — $0 — 1d 14h 15m — vehicles — HiBid
   https://hibid.com/michigan/lot/332212845/black-truck-topper
-- **Red Truck Topper** — $0 — 2d 22h 4m — vehicles — HiBid
+- **Red Truck Topper** — $0 — 1d 14h 16m — vehicles — HiBid
   https://hibid.com/michigan/lot/332212850/red-truck-topper
-- **Van Heusen Women's Stretch Pants Size 8** — $0 — 2d 22h 16m — vehicles — HiBid
+- **Van Heusen Women's Stretch Pants Size 8** — $0 — 1d 14h 28m — vehicles — HiBid
   https://hibid.com/michigan/lot/333241051/van-heusen-womens-stretch-pants-size-8
-- **DeWalt model DXV09P shop vac.** — $5 — 3d 1h 3m — tools_equipment — HiBid
+- **Vizio 32" TV, 25" Vizio.** — $0 — 1d 17h 11m — electronics — HiBid
+  https://hibid.com/michigan/lot/332976879/vizio-32--tv--25--vizio-
+- **DeWalt model DXV09P shop vac.** — $5 — 1d 17h 16m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332976931/dewalt-model-dxv09p-shop-vac-
-- **Wieze 3500 pound electric trailer jack in box.** — $19 — 3d 1h 17m — vehicles — HiBid — NEW
-  https://hibid.com/michigan/lot/332977316/wieze-3500-pound-electric-trailer-jack-in-box-
-- **King Craft 2000 watt electric generator. Note:** — $11 — 3d 1h 18m — tools_equipment — HiBid
+- **King Craft 2000 watt electric generator. Note:** — $11 — 1d 17h 31m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332977346/king-craft-2000-watt-electric-generator--note-
-- **Trailer levelers.** — $19 — 3d 1h 20m — vehicles — HiBid
+- **Trailer levelers.** — $19 — 1d 17h 33m — vehicles — HiBid
   https://hibid.com/michigan/lot/332977367/trailer-levelers-
-- **DeWalt model DW303M corded recip saw with hard** — $5 — 3d 1h 26m — tools_equipment — HiBid
+- **DeWalt model DW303M corded recip saw with hard** — $5 — 1d 17h 39m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332977570/dewalt-model-dw303m-corded-recip-saw-with-hard
-- **Traveller lawn mower battery U1-340 part# CCA** — $6 — 3d 1h 33m — tools_equipment — HiBid
+- **Traveller lawn mower battery U1-340 part# CCA** — $11 — 1d 17h 46m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/333046759/traveller-lawn-mower-battery-u1-340-part--cca
-- **Milwaukee foldable dolly.** — $0 — 3d 1h 40m — tools_equipment — HiBid
+- **Milwaukee foldable dolly.** — $5 — 1d 17h 53m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332977686/milwaukee-foldable-dolly-
-- **Trailer jacks.** — $16 — 3d 1h 44m — vehicles — HiBid
+- **Trailer jacks.** — $19 — 1d 17h 57m — vehicles — HiBid
   https://hibid.com/michigan/lot/332977732/trailer-jacks-
-- **Troybilt 21" cut push mower.** — $5 — 3d 1h 47m — tools_equipment — HiBid
+- **Troybilt 21" cut push mower.** — $5 — 1d 18h — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332977767/troybilt-21--cut-push-mower-
-- **Snapper 20" snow blower model SX5200.** — $0 — 3d 1h 47m — tools_equipment — HiBid
+- **Snapper 20" snow blower model SX5200.** — $0 — 1d 18h — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332977771/snapper-20--snow-blower-model-sx5200-
-- **XL 2400 PSI pressure washer with Honda engine.** — $5 — 3d 1h 53m — tools_equipment — HiBid
+- **XL 2400 PSI pressure washer with Honda engine.** — $7 — 1d 18h 6m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332977834/xl-2400-psi-pressure-washer-with-honda-engine-
-- **Propane torch, chainsaw safety chaps, tire** — $16 — 3d 2h 1m — tools_equipment — HiBid
+- **Hydraulic cement, marine shrink vents, trailer** — $0 — 1d 18h 15m — vehicles — HiBid — NEW
+  https://hibid.com/michigan/lot/332977961/hydraulic-cement--marine-shrink-vents--trailer
+- **Propane torch, chainsaw safety chaps, tire** — $22 — 1d 18h 15m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332977963/propane-torch--chainsaw-safety-chaps--tire
-- **Ryobi battery operated hand tools includes caulk** — $7 — 3d 2h 2m — tools_equipment — HiBid
+- **Ryobi battery operated hand tools includes caulk** — $7 — 1d 18h 16m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332977987/ryobi-battery-operated-hand-tools-includes-caulk
-- **MISC. COMPUTER GEAR** — ? — closes/opens 12/03/2026 — electronics — HiBid — NEW
+- **ANTIQUE CHEST DRILL** — ? — closes/opens 12/03/2026 — tools_equipment — HiBid — NEW
+  https://hibid.com/michigan/lot/333714319/antique-chest-drill
+- **MISC. COMPUTER GEAR** — ? — closes/opens 12/03/2026 — electronics — HiBid
   https://hibid.com/michigan/lot/333714290/misc--computer-gear
-- **3- Snap On Dale Sr Posters Daytona 500 No 3** — $0 — 3d 19h 53m — tools_equipment — HiBid
+- **3- Snap On Dale Sr Posters Daytona 500 No 3** — $0 — 2d 12h 5m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332543950/3--snap-on-dale-sr-posters-daytona-500-no-3
-- **Purse Lot Inc Kathy Van Zeeland** — $0 — 3d 19h 59m — vehicles — HiBid
-  https://hibid.com/michigan/lot/332543980/purse-lot-inc-kathy-van-zeeland
-- **Porter Cable 150 PSI Portable Air Compressor** — $5 — 3d 19h 59m — tools_equipment — HiBid
+- **Porter Cable 150 PSI Portable Air Compressor** — $6 — 2d 12h 11m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/331788019/porter-cable-150-psi-portable-air-compressor
-- **Porter Cable Jetstream Air Compressor and Hose** — $19 — 3d 20h 16m — tools_equipment — HiBid
+- **Purse Lot Inc Kathy Van Zeeland** — $0 — 2d 12h 12m — vehicles — HiBid
+  https://hibid.com/michigan/lot/332543980/purse-lot-inc-kathy-van-zeeland
+- **Porter Cable Jetstream Air Compressor and Hose** — $21 — 2d 12h 28m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/331788089/porter-cable-jetstream-air-compressor-and-hose
-- **Antique wood frame buck / bow saw** — $0 — 3d 20h 28m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/331195092/antique-wood-frame-buck---bow-saw
-- **Barbie's Sweet Orchard Farm Tractor** — $0 — 3d 20h 56m — tools_equipment — HiBid
+- **Barbie's Sweet Orchard Farm Tractor** — $0 — 2d 13h 8m — tools_equipment — HiBid
   https://hibid.com/michigan/lot/331296487/barbies-sweet-orchard-farm-tractor
-- **Vintage Tool Lot** — $2 — 3d 21h 25m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/332544416/vintage-tool-lot
-- **Ricky Van Shelton** — $0 — 3d 23h 20m — vehicles — HiBid
+- **Ricky Van Shelton** — $0 — 2d 15h 32m — vehicles — HiBid
   https://hibid.com/michigan/lot/331297395/ricky-van-shelton
-- **Ricky Van Shelton-Loving Proof-1988** — $0 — 3d 23h 20m — vehicles — HiBid
+- **Ricky Van Shelton-Loving Proof-1988** — $0 — 2d 15h 32m — vehicles — HiBid
   https://hibid.com/michigan/lot/331297396/ricky-van-shelton-loving-proof-1988
-- **The Art Van Damme Quintette** — $0 — 3d 23h 32m — vehicles — HiBid
+- **Vintage J.C. Van Hunnik "Pacific Monsoon"** — $0 — 2d 15h 32m — vehicles — HiBid
+  https://hibid.com/michigan/lot/331203358/vintage-j-c--van-hunnik--pacific-monsoon-
+- **The Art Van Damme Quintette** — $0 — 2d 15h 45m — vehicles — HiBid
   https://hibid.com/michigan/lot/331297470/the-art-van-damme-quintette
+- **iPad (7th generation) Wi-Fi** — $50 — 3 days 7 hours — electronics — Public Surplus — NEW
+  https://www.publicsurplus.com/sms/auction/view?auc=4137889
+- **13" MacBook Air (M1,2020)** — $150 — 3 days 7 hours — electronics — Public Surplus — NEW
+  https://www.publicsurplus.com/sms/auction/view?auc=4137822
+- **2008 THOMAS SCHOOL BUS** — $1,000 — 3 days 9 hours — vehicles — Public Surplus
+  https://www.publicsurplus.com/sms/auction/view?auc=4112767
+- **2015 Thomas C2 School Bus** — $2,000 — 3 days 9 hours — vehicles — Public Surplus
+  https://www.publicsurplus.com/sms/auction/view?auc=4124959
+- **2010 Thomas School Bus** — $1,000 — 3 days 9 hours — vehicles — Public Surplus
+  https://www.publicsurplus.com/sms/auction/view?auc=4112754
+- **Chevrolet Brickyard 400 Pace Truck Model** — ? — closes/opens 12/04/2026 — vehicles — HiBid
+  https://hibid.com/michigan/lot/332627715/chevrolet-brickyard-400-pace-truck-model
+- **Maisto 1948 Ford F1 Harley-Davidson Pickup** — ? — closes/opens 12/04/2026 — vehicles — HiBid
+  https://hibid.com/michigan/lot/332627819/maisto-1948-ford-f1-harley-davidson-pickup
 - **1986 GMC Brigadier 2000 Gallon Tanker with 1250 GPM Hale Pump** — $1,500 — n/a — vehicles — Municibid
   https://municibid.com/listing/87284128/1986-gmc-brigadier-2000-gallon-tanker-with-1250-gpm-hale-pump
-- **Volvo Semi ProStar Premium 6×4 sleeper truck** — $10 — n/a — vehicles — HiBid
+- **2016 Ford Transit Shuttle Bus** — $1,550 — n/a — vehicles — Municibid
+  https://municibid.com/listing/87088196/2016-ford-transit-shuttle-bus
+- **Challenger MR6 6,000-lb Mid-Rise Portable Lift** — $450 — n/a — tools_equipment — Municibid — NEW
+  https://municibid.com/listing/86220777/challenger-mr6-6-000-lb-mid-rise-portable-lift
+- **Volvo Semi ProStar Premium 6×4 sleeper truck** — $225 — n/a — vehicles — HiBid
   https://hibid.com/michigan/lot/332087494/volvo-semi-prostar-premium-6-4-sleeper-truck
 - **Ford 6' Finish mower** — $10 — n/a — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332087506/ford-6-finish-mower
@@ -357,7 +347,7 @@
   https://hibid.com/michigan/lot/332087490/john-deere-3020-gas-wide-front-low-hours
 - **Ford 340 Tractor Loader** — $0 — n/a — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332087507/ford-340-tractor-loader
-- **TYM T254 Tractor Loader Back Hoe** — $475 — n/a — tools_equipment — HiBid
+- **TYM T254 Tractor Loader Back Hoe** — $1,050 — n/a — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332087491/tym-t254-tractor-loader-back-hoe
 - **welder** — $0 — n/a — tools_equipment — HiBid
   https://hibid.com/michigan/lot/332087502/welder
@@ -365,6 +355,22 @@
   https://hibid.com/michigan/lot/332548877/apple-imac-g4-desktop-computer
 - **Hewlett-Packard 9830A Calculator and 9866A Printer** — $10 — n/a — electronics — HiBid
   https://hibid.com/michigan/lot/332548876/hewlett-packard-9830a-calculator-and-9866a-printer
+- **Dell Latitude 5580 i5 7th 8GB DDR4 RAM *No HDD*** — $50 — buy now — electronics — MSU Surplus Store
+  https://msusurplusstore.com/products/dell-latitude-5580-i5-7th-8gb-ddr4-ram-no-hdd
+- **Dell Latitude E7450 i7 5th Gen 16GB DDR3 *No HDD No OS*** — $30 — buy now — electronics — MSU Surplus Store
+  https://msusurplusstore.com/products/dell-latitude-e7450-i7-5th-gen-no-hdd
+- **Dell Latitude E7450 i5 5th Gen *No HDD No OS*** — $25 — buy now — electronics — MSU Surplus Store — NEW
+  https://msusurplusstore.com/products/dell-latitude-e7450-i5-5th-gen-no-hdd
+- **Dell Latitude 7490 i7 8th Gen *No HDD*** — $75 — buy now — electronics — MSU Surplus Store — NEW
+  https://msusurplusstore.com/products/dell-latitude-7490-i7-8th-gen-no-hdd-no-os
+- **Dell Latitude 7480 i5 7th Gen *No HDD*** — $50 — buy now — electronics — MSU Surplus Store — NEW
+  https://msusurplusstore.com/products/dell-latitude-7480-i5-7th-gen-no-hdd
+- **Dell Latitude 7390 2-in-1 i5 8th Gen *No HDD*** — $80 — buy now — electronics — MSU Surplus Store — NEW
+  https://msusurplusstore.com/products/dell-latitude-7390-2-in-1-i5-8th-gen-no-hdd
+- **IM West Gym Equipment Pick Up Appointment 12/9/26** — $0 — buy now — tools_equipment — MSU Surplus Store — NEW
+  https://msusurplusstore.com/products/im-west-gym-equipment-pick-up-appointment-12-9-26
+- **Dell Optiplex 5400 All in One (AIO) 23.8" i5 12th Gen with Windows 11 Pro** — $250 — buy now — electronics — MSU Surplus Store — NEW
+  https://msusurplusstore.com/products/dell-optiplex-5400-all-in-one-aio-23-8-i7-12th-gen-with-windows-11-pro
 - **Lowell Server Shelf 2U 14 inch Pack of 2  *New in Box*** — $150 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/lowell-server-shelf-2u-14-inch-2-new-in-box
 - **HP LaserJet P2055dn Printer** — $30 — buy now — electronics — MSU Surplus Store
@@ -419,7 +425,7 @@
   https://msusurplusstore.com/products/dell-21-5-widescreen-lcd-monitor-with-displayport
 - **Dell 24" Widescreen Monitor** — $35 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/dell-24-widescreen-led-monitor
-- **Hyster Pallet Jack *Parts or Repair*** — $20 — buy now — tools_equipment — MSU Surplus Store
+- **Hyster Pallet Jack *Parts or Repair*** — $21 — buy now — tools_equipment — MSU Surplus Store
   https://msusurplusstore.com/products/hyster-pallet-jack-parts-or-repair
 - **Asus Z10 Zenpad Tablet P001 Verizon Only 32GB Tablet** — $85 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/asus-z10-zenpad-tablet-p001-verizon-only-32gb-tablet
@@ -471,8 +477,6 @@
   https://msusurplusstore.com/products/apple-ipad-pro-1st-gen-512gb-11-unlocked-gray-a2013-1
 - **Dell Precision 5560 i7 11th Gen Windows 11 Pro** — $350 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/dell-precision-5560-i7-11th-gen-windows-11-pro
-- **Dell Precision 7550 i7 10th Gen Windows 11 Pro** — $300 — buy now — electronics — MSU Surplus Store
-  https://msusurplusstore.com/products/dell-precision-7550-i7-7th-gen-windows-11-pro
 - **Dell Latitude 3520 i7 11th Gen Windows 11 Pro** — $350 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/dell-latitude-3520-i7-11th-gen-windows-11-pro
 - **Dell Latitude 7430 i7 12th Gen Windows 11 Pro *Soldered RAM*** — $350 — buy now — electronics — MSU Surplus Store
@@ -573,8 +577,6 @@
   https://msusurplusstore.com/products/stryker-command-2-sag-saw
 - **HP LaserJet P4015N Laser Printer *Faded Prints*** — $20 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/hp-laserjet-p4015n-laser-printer-faded-prints
-- **Acer AL1917W LCD Monitor** — $10 — buy now — electronics — MSU Surplus Store
-  https://msusurplusstore.com/products/dell-19-lcd-monitor-copy-4
 - **Microsoft Surface Pro 7 i5 10th Gen 8GB 256GB Matte Black - Frayed Cover** — $220 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/microsoft-surface-pro-7-i5-10th-gen-8gb-256gb-matte-black-frayed-cover
 - **Microsoft Surface Pro 6 i5 8GB 256GB Windows 11** — $200 — buy now — electronics — MSU Surplus Store
@@ -689,8 +691,6 @@
   https://msusurplusstore.com/products/dell-precision-7540-i7-9th-gen-windows-11-pro
 - **Dell Precision 7730 i7 8th Gen Windows 11 Pro** — $200 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/dell-precision-7730-i7-8th-gen-windows-11-pro
-- **HP LaserJet 600 Laser Printer M602 *Faded Menu Screen*** — $25 — buy now — electronics — MSU Surplus Store
-  https://msusurplusstore.com/products/hp-laserjet-600-laser-printer-m602-copy-1
 - **HP LaserJet Pro MFP M227fdn Multifunction Laser Printer** — $140 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/hp-laserjet-pro-mfp-m227fdn-multifunction-laser-printer
 - **Apple MacBook Pro 2019 15.4" 2.6 GHz i7-9750H 16GB 250GB *Battery Warning*** — $290 — buy now — electronics — MSU Surplus Store
@@ -799,8 +799,6 @@
   https://msusurplusstore.com/products/epson-powerlite-pro-g6070w-3lcd-digital-projector-0-500-hours
 - **Dell Latitude 5490 i5 8th Gen Windows 11 Pro *Worn Keys*** — $145 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/dell-latitude-5490-i5-8th-gen-windows-11-pro-missing-keys
-- **Middle Atlantic 3U Solid Server Rack Shelf** — $15 — buy now — electronics — MSU Surplus Store
-  https://msusurplusstore.com/products/3u-solid-server-rack-shelf
 - **Hewlett Packard Agilent G1512A GC Autosampler Controller** — $150 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/hewlett-packard-agilent-g1512a-gc-autosampler-controller
 - **Hewlett Packard/Agilent G1513A Automatic Liquid Sampler/Injector** — $150 — buy now — electronics — MSU Surplus Store
@@ -1219,3 +1217,5 @@
   https://msusurplusstore.com/products/motorola-wpln4114ar-impres-adaptive-charger-copy
 - **Amazon Basics V620SILVER4P Computer Speakers** — $11 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/amazon-basics-v620silver4p-computer-speakers
+- **Kramer Tools 401DN Composite to Y/C Decoder** — $19 — buy now — tools_equipment — MSU Surplus Store
+  https://msusurplusstore.com/products/kramer-tools-401dn-composite-to-y-c-decoder
