@@ -1,12 +1,6 @@
-# MI surplus shortlist — 2026-12-29T04:59+00:00 UTC
-553 candidates from 3587 Michigan listings (70 server/PC parts, listed first)
+# MI surplus shortlist — 2026-12-30T03:47+00:00 UTC
+493 candidates from 3116 Michigan listings (66 server/PC parts, listed first)
 
-- **F15) New Smart Cook Spaghetti Server** — $0 — 22h 49m — server_pc — HiBid
-  https://hibid.com/michigan/lot/337656203/f15--new-smart-cook-spaghetti-server?ref=lot-list
-- **Crock Pot Express, and 3 Tier Server** — $5 — 1d 18h 13m — server_pc — HiBid
-  https://hibid.com/michigan/lot/336746415/crock-pot-express--and-3-tier-server?ref=lot-list
-- **Bella Cucina Double Slow Cooker Buffet Server Lids** — $8 — 1d 19h 37m — server_pc — HiBid
-  https://hibid.com/michigan/lot/336193483/bella-cucina-double-slow-cooker-buffet-server-lids?ref=lot-list
 - **Dell Compellent SC9000 SAN Controller 2x Xeon E5-2667 v3 0F4YMD Cache** — $300 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/dell-compellent-sc9000-san-controller-2x-xeon-e5-2667-v3-0f4ymd-cache
 - **Dell XPS 15-9570 i7 8th Gen Nvidia GTX1050TI Windows 11 Pro** — $300 — buy now — server_pc — MSU Surplus Store
@@ -19,8 +13,6 @@
   https://msusurplusstore.com/products/dell-desktop-i7-10th-gen-16gb-ram-with-windows-11-pro
 - **Dell Desktop i5 6th Gen 8GB RAM *No HDD*** — $30 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/dell-desktop-i5-6th-gen-8gb-ram-no-hdd
-- **Dell Precision 3630 i5 8th Gen 8GB RAM *No HDD*** — $80 — buy now — server_pc — MSU Surplus Store
-  https://msusurplusstore.com/products/dell-precision-3630-i5-8th-gen-8gb-ram-no-hdd
 - **Dell Inspiron 15-3000 i5 10th Gen *No HDD*** — $60 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/dell-inspiron-15-3000-i5-10th-gen-no-hdd
 - **Dell Desktop i7 7th Gen 8GB RAM *No HDD*** — $50 — buy now — server_pc — MSU Surplus Store
@@ -141,120 +133,10 @@
   https://msusurplusstore.com/products/nvidia-quadro-p400-2gb-gddr5-pcie-video-graphics-card-low-profile
 - **Dell Desktop (MFF) i5 9th Gen 16GB RAM with Windows 11 Pro with Wireless** — $175 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/dell-desktop-mff-i5-9th-gen-16gb-ram-with-windows-11-pro-with-wireless
-- **Model Car Kits & Custom Lowrider Lot** — $4 — 19h 26m — vehicles — HiBid
-  https://hibid.com/michigan/lot/337299597/model-car-kits-and-custom-lowrider-lot?ref=lot-list
-- **Attrib. Arcade Allis Chalmers Cast Iron Tractor** — $6 — 19h 51m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/337299746/attrib--arcade-allis-chalmers-cast-iron-tractor?ref=lot-list
-- **DEST PC Scan Model 650 Desktop Scanner** — $0 — 20h 37m — electronics — HiBid — NEW
-  https://hibid.com/michigan/lot/337300023/dest-pc-scan-model-650-desktop-scanner?ref=lot-list
-- **Van Heusen Women's Stretch Pants Size 8** — $0 — 20h 46m — vehicles — HiBid
-  https://hibid.com/michigan/lot/337554536/van-heusen-womens-stretch-pants-size-8?ref=lot-list
-- **C12) HP 15-dw3365st Laptop Computer** — $28 — 21h — electronics — HiBid
-  https://hibid.com/michigan/lot/337241983/c12--hp-15-dw3365st-laptop-computer?ref=lot-list
-- **F9) AR Blue Clean pressure washer 1.3 GPM** — $9 — 21h 28m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/337242305/f9--ar-blue-clean-pressure-washer-1-3-gpm?ref=lot-list
-- **Bentley Model 100C Portable Black & White TV** — $0 — 21h 28m — electronics — HiBid
-  https://hibid.com/michigan/lot/337300327/bentley-model-100c-portable-black-and-white-tv?ref=lot-list
-- **F10) vintage snap on socket 3/8 drive 1/2”** — $1 — 22h 7m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/337242473/f10--vintage-snap-on-socket-3-8-drive-1-2-?ref=lot-list
-- **Dealt Regular  Drill and Hammer Drill works good** — $13 — 22h 45m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/337562339/dealt-regular--drill-and-hammer-drill-works-good?ref=lot-list
-- **Samsung Galaxy Tab A11+ 5G 128 GB Tablet** — $22 — 1d 18h 15m — electronics — HiBid
-  https://hibid.com/michigan/lot/336746430/samsung-galaxy-tab-a11--5g-128-gb-tablet?ref=lot-list
-- **Amazon Fire HD Plus 11th Generation Tablet (2021)** — $5 — 1d 18h 22m — electronics — HiBid
-  https://hibid.com/michigan/lot/336746508/amazon-fire-hd-plus-11th-generation-tablet--2021-?ref=lot-list
-- **Apple Macbook Pro 15 Inch Core I7 Laptop (2011)** — $18 — 1d 18h 22m — electronics — HiBid
-  https://hibid.com/michigan/lot/336746510/apple-macbook-pro-15-inch-core-i7-laptop--2011-?ref=lot-list
-- **15-inch Aluminum Unibody MacBook Pro** — $46 — 1d 18h 22m — electronics — HiBid
-  https://hibid.com/michigan/lot/336746513/15-inch-aluminum-unibody-macbook-pro?ref=lot-list
-- **15-inch Retina MacBook Pro** — $68 — 1d 18h 22m — electronics — HiBid
-  https://hibid.com/michigan/lot/336746511/15-inch-retina-macbook-pro?ref=lot-list
-- **John Deere 47 Snowblower Attachment** — $0 — 1d 19h — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/337554630/john-deere-47-snowblower-attachment?ref=lot-list
-- **Honda Harmony HRB 215 Lawn Mower** — $6 — 1d 19h 3m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/337607138/honda-harmony-hrb-215-lawn-mower?ref=lot-list
-- **Milwaukee M18 FUEL Blower** — $5 — 1d 19h 23m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/337555320/milwaukee-m18-fuel-blower?ref=lot-list
-- **HP Laptop with Removable Battery** — $6 — 1d 19h 26m — electronics — HiBid
-  https://hibid.com/michigan/lot/336193447/hp-laptop-with-removable-battery?ref=lot-list
-- **Apple iPad 16GB with Cover** — $0 — 1d 19h 31m — electronics — HiBid
-  https://hibid.com/michigan/lot/337555337/apple-ipad-16gb-with-cover?ref=lot-list
-- **Hats Nightmare Before Christmas Snap On & Earmuffs** — $5 — 1d 20h 3m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336193558/hats-nightmare-before-christmas-snap-on-and-earmuffs?ref=lot-list
-- **Tool Assortment: Disston, Stanley** — $6 — 1d 20h 16m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/337554682/tool-assortment--disston--stanley?ref=lot-list
-- **Assorted Vintage Tools and Automotive** — $0 — 1d 21h 1m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/337554773/assorted-vintage-tools-and-automotive?ref=lot-list
-- **Fountain Nozzles Electric Air Pump Hose & Fitting** — $0 — 1d 21h 5m — tools_equipment — HiBid — NEW
-  https://hibid.com/michigan/lot/336842739/fountain-nozzles-electric-air-pump-hose-and-fitting?ref=lot-list
-- **Van Heusen Women's Black Wool Coat, S** — $0 — 1d 21h 49m — vehicles — HiBid
-  https://hibid.com/michigan/lot/337554867/van-heusen-womens-black-wool-coat--s?ref=lot-list
-- **Dell 17-inch LCD computer monitor** — $0 — 1d 23h 17m — electronics — HiBid
-  https://hibid.com/michigan/lot/337555045/dell-17-inch-lcd-computer-monitor?ref=lot-list
-- **Dell 1707FP LCD Monitor 17 in** — $0 — 1d 23h 18m — electronics — HiBid
-  https://hibid.com/michigan/lot/337555046/dell-1707fp-lcd-monitor-17-in?ref=lot-list
-- **LG Flatron L1942T 19 in Monitor** — $0 — 1d 23h 18m — electronics — HiBid
-  https://hibid.com/michigan/lot/337555047/lg-flatron-l1942t-19-in-monitor?ref=lot-list
-- **HP 1740 17-Inch LCD Monitor** — $0 — 1d 23h 19m — electronics — HiBid
-  https://hibid.com/michigan/lot/337555048/hp-1740-17-inch-lcd-monitor?ref=lot-list
-- **3 assorted John Deere/Cub Cadet lawnmower seat** — $0 — 2d 19h 1m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336940924/3-assorted-john-deere-cub-cadet-lawnmower-seat?ref=lot-list
-- **All - Power 3200 psi pressure washer, has good** — $3 — 2d 19h 5m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336940957/all---power-3200-psi-pressure-washer--has-good?ref=lot-list
-- **Vintage Lincoln electric arc welder, AC 225 amp,** — $62 — 2d 19h 7m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336940976/vintage-lincoln-electric-arc-welder--ac-225-amp-?ref=lot-list
-- **Lot of miscellaneous new lawn mower parts, etc** — $2 — 2d 19h 14m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336941026/lot-of-miscellaneous-new-lawn-mower-parts--etc?ref=lot-list
-- **Lot of assorted lawn mower air filters, etc** — $1 — 2d 19h 20m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336941059/lot-of-assorted-lawn-mower-air-filters--etc?ref=lot-list
-- **Air compressor hose storage reel with hose,** — $3 — 2d 19h 21m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336941064/air-compressor-hose-storage-reel-with-hose-?ref=lot-list
-- **Milwaukee Magnum electric 1/2" holeshooter drill** — $0 — 2d 19h 30m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336941131/milwaukee-magnum-electric-1-2--holeshooter-drill?ref=lot-list
-- **Harvest King 5 gallon bucket universal tractor** — $0 — 2d 19h 40m — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336941210/harvest-king-5-gallon-bucket-universal-tractor?ref=lot-list
-- **2009 Ford F-150 Cab and a half** — $3,000 — 3 days 15 hours — vehicles — Public Surplus
+- **2009 Ford F-150 Cab and a half** — $3,000 — 2 days 16 hours — vehicles — Public Surplus
   https://www.publicsurplus.com/sms/auction/view?auc=4149505
-- **Advertising Oldsmobile GMC truck sales** — ? — closes/opens 01/01/2027 — vehicles — HiBid
-  https://hibid.com/michigan/lot/336750201/advertising-oldsmobile-gmc-truck-sales?ref=lot-list
-- **Van Halen guitar and Pick collection. .999 fine** — ? — closes/opens 01/01/2027 — vehicles — HiBid
-  https://hibid.com/michigan/lot/336751806/van-halen-guitar-and-pick-collection---999-fine?ref=lot-list
-- **3' x 2' lawn trailer. Note: has bad tires.** — ? — closes/opens 01/01/2027 — vehicles — HiBid
-  https://hibid.com/michigan/lot/336752879/3-x-2-lawn-trailer--note--has-bad-tires-?ref=lot-list
-- **42" Wide Simplicity garden tractor snow plow** — ? — closes/opens 01/01/2027 — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336752873/42--wide-simplicity-garden-tractor-snow-plow?ref=lot-list
-- **Metal lawn mower ramps.** — ? — closes/opens 01/01/2027 — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336752866/metal-lawn-mower-ramps-?ref=lot-list
-- **Metal Genessee Bank wagon and tractor, truck** — ? — closes/opens 01/01/2027 — vehicles — HiBid
-  https://hibid.com/michigan/lot/336750916/metal-genessee-bank-wagon-and-tractor--truck?ref=lot-list
-- **John Deere sewing tractor. Measures: 14" H x 19"** — ? — closes/opens 01/01/2027 — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336752300/john-deere-sewing-tractor--measures--14--h-x-19-?ref=lot-list
-- **Craftsman 1HP 7 gallon portable air compressor.** — ? — closes/opens 01/01/2027 — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336752613/craftsman-1hp-7-gallon-portable-air-compressor-?ref=lot-list
-- **Yard Machines 21" gas snow blower.** — ? — closes/opens 01/01/2027 — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336752856/yard-machines-21--gas-snow-blower-?ref=lot-list
-- **20" snow blower.** — ? — closes/opens 01/01/2027 — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336752887/20--snow-blower-?ref=lot-list
-- **Toro power throw 724 snow blower.** — ? — closes/opens 01/01/2027 — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336752888/toro-power-throw-724-snow-blower-?ref=lot-list
-- **Aries ST 504 snow blower with tire chains.** — ? — closes/opens 01/01/2027 — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336752855/aries-st-504-snow-blower-with-tire-chains-?ref=lot-list
 - **Challenger MR6 6,000-lb Mid-Rise Portable Lift** — $700 — n/a — tools_equipment — Municibid
   https://municibid.com/listing/86220777/challenger-mr6-6-000-lb-mid-rise-portable-lift
-- **Glen Van Fleet Fish Spearing Decoy** — $0 — n/a — vehicles — HiBid
-  https://hibid.com/michigan/lot/336375306/glen-van-fleet-fish-spearing-decoy?ref=lot-list
-- **Glen Van Fleet Fish Spearing Decoy** — $0 — n/a — vehicles — HiBid
-  https://hibid.com/michigan/lot/336375304/glen-van-fleet-fish-spearing-decoy?ref=lot-list
-- **Glen Van Fleet Fish Spearing Decoy** — $0 — n/a — vehicles — HiBid
-  https://hibid.com/michigan/lot/336375305/glen-van-fleet-fish-spearing-decoy?ref=lot-list
-- **Van Cleef & Arpels First & YSL Mini Perfumes** — $5 — n/a — vehicles — HiBid
-  https://hibid.com/michigan/lot/336767999/van-cleef-and-arpels-first-and-ysl-mini-perfumes?ref=lot-list
-- **Tire Inflator 250 4-In-1 Air Compressor** — $0 — n/a — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336768364/tire-inflator-250-4-in-1-air-compressor?ref=lot-list
-- **Michelin Roadside Kit w 300 PSI Compressor** — $0 — n/a — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336767938/michelin-roadside-kit-w-300-psi-compressor?ref=lot-list
-- **Kärcher K 1.600 1600 PSI Pressure Washer** — $0 — n/a — tools_equipment — HiBid
-  https://hibid.com/michigan/lot/336767883/k-rcher-k-1-600-1600-psi-pressure-washer?ref=lot-list
 - **Dell Compellent SC400 2U 12-Bay 3.5" 12Gb SAS Expansion Enclosure** — $600 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/dell-compellent-sc400-2u-12-bay-3-5-12gb-sas-expansion-enclosure
 - **Black Jack Osamu Tezuka Vol. 2 2008 SC** — $15 — buy now — tools_equipment — MSU Surplus Store
@@ -569,8 +451,6 @@
   https://msusurplusstore.com/products/apple-ipad-4th-gen-16gb-9-7-wifi-only-a1458-4
 - **Apple iPad Pro 1st Gen 128GB 9.7" Unlocked Black A1674** — $95 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/apple-ipad-pro-1st-gen-128gb-9-7-unlocked-black-a1674
-- **Apple iPad Pro 2nd Gen 256GB 12.9" Unlocked Silver A1671** — $200 — buy now — electronics — MSU Surplus Store
-  https://msusurplusstore.com/products/apple-silver-ipad-pro-2nd-gen-256gb-12-9-a1671-unlocked
 - **Apple iPad Pro 2nd Gen 256GB 12.9" WiFi Only White A1670** — $200 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/apple-ipad-pro-2nd-gen-256gb-12-9-wifi-only-white-a1670
 - **Juniper QFX5100-48S Ethernet Switch #3** — $200 — buy now — electronics — MSU Surplus Store
