@@ -1,5 +1,5 @@
-# MI surplus shortlist — 2026-12-30T03:47+00:00 UTC
-493 candidates from 3116 Michigan listings (66 server/PC parts, listed first)
+# MI surplus shortlist — 2026-12-31T03:55+00:00 UTC
+489 candidates from 3081 Michigan listings (65 server/PC parts, listed first)
 
 - **Dell Compellent SC9000 SAN Controller 2x Xeon E5-2667 v3 0F4YMD Cache** — $300 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/dell-compellent-sc9000-san-controller-2x-xeon-e5-2667-v3-0f4ymd-cache
@@ -11,8 +11,6 @@
   https://msusurplusstore.com/products/32gb-2rx4-pc4-19200-ddr4-2400-ecc-registered-ram
 - **Dell Desktop i7 10th Gen 16GB RAM with Windows 11 Pro** — $300 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/dell-desktop-i7-10th-gen-16gb-ram-with-windows-11-pro
-- **Dell Desktop i5 6th Gen 8GB RAM *No HDD*** — $30 — buy now — server_pc — MSU Surplus Store
-  https://msusurplusstore.com/products/dell-desktop-i5-6th-gen-8gb-ram-no-hdd
 - **Dell Inspiron 15-3000 i5 10th Gen *No HDD*** — $60 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/dell-inspiron-15-3000-i5-10th-gen-no-hdd
 - **Dell Desktop i7 7th Gen 8GB RAM *No HDD*** — $50 — buy now — server_pc — MSU Surplus Store
@@ -133,7 +131,7 @@
   https://msusurplusstore.com/products/nvidia-quadro-p400-2gb-gddr5-pcie-video-graphics-card-low-profile
 - **Dell Desktop (MFF) i5 9th Gen 16GB RAM with Windows 11 Pro with Wireless** — $175 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/dell-desktop-mff-i5-9th-gen-16gb-ram-with-windows-11-pro-with-wireless
-- **2009 Ford F-150 Cab and a half** — $3,000 — 2 days 16 hours — vehicles — Public Surplus
+- **2009 Ford F-150 Cab and a half** — $3,000 — 1 day 16 hours — vehicles — Public Surplus
   https://www.publicsurplus.com/sms/auction/view?auc=4149505
 - **Challenger MR6 6,000-lb Mid-Rise Portable Lift** — $700 — n/a — tools_equipment — Municibid
   https://municibid.com/listing/86220777/challenger-mr6-6-000-lb-mid-rise-portable-lift
@@ -183,8 +181,6 @@
   https://msusurplusstore.com/products/dell-latitude-7420-i7-11th-gen-windows-11-pro-poor-battery-health
 - **Dell Latitude 7410 i7 10th Gen Windows 11 Pro *Integrated RAM*** — $275 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/dell-latitude-7410-i7-10th-gen-windows-11-pro-integrated-ram-1
-- **Dell Latitude E7470 i7 6th Gen Windows 11 Pro** — $75 — buy now — electronics — MSU Surplus Store
-  https://msusurplusstore.com/products/dell-latitude-e7470-i7-windows-11-pro
 - **Dell Latitude 7420 i7 11th Gen Windows 11 Pro *Worn Keys Battery Poor Soldered RAM*** — $250 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/dell-latitude-7420-i7-11th-gen-windows-11-pro-worn-keys-battery-poor-soldered-ram
 - **Dell Latitude 7430 i7 12th Gen Windows 11 Pro** — $375 — buy now — electronics — MSU Surplus Store
@@ -241,12 +237,8 @@
   https://msusurplusstore.com/products/apple-imac-4-2ghz-i7-27-inch-retina-5k-2017-copy
 - **Apple iMac 27" 3.0Ghz i5 8th Gen 2019 16GB RAM 1TB Fusion** — $275 — buy now — vehicles — MSU Surplus Store
   https://msusurplusstore.com/products/apple-imac-27-3-0ghz-i5-8th-gen-2019-16gb-ram-1tb-fusion-copy
-- **Dell Latitude E5450 i5 5th Gen *No HDD*** — $20 — buy now — electronics — MSU Surplus Store
-  https://msusurplusstore.com/products/dell-latitude-e5450-i5-5th-gen-no-hdd
 - **Dell Latitude 5480 i7 7th Gen *No HDD*** — $60 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/dell-latitude-5480-i7-7th-gen-no-hdd
-- **Dell Latitude 5480 i5 7th Gen *No HDD*** — $50 — buy now — electronics — MSU Surplus Store
-  https://msusurplusstore.com/products/dell-latitude-5480-i5-7th-gen-no-hdd
 - **HP LaserJet Pro 400 Color Laser Printer M451nw** — $100 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/hp-laserjet-pro-400-color-laser-printer-m451nw
 - **HP LaserJet P2055dn Printer** — $30 — buy now — electronics — MSU Surplus Store

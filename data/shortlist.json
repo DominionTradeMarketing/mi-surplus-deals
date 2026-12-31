@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_utc": "2026-12-30T03:47+00:00",
-  "total_listings": 3116,
-  "shortlist_count": 493,
-  "server_pc_count": 66
+  "generated_utc": "2026-12-31T03:55+00:00",
+  "total_listings": 3081,
+  "shortlist_count": 489,
+  "server_pc_count": 65
  },
  "items": [
   {
@@ -72,20 +72,6 @@
    "hours_left": null,
    "location": "East Lansing, MI",
    "url": "https://msusurplusstore.com/products/dell-desktop-i7-10th-gen-16gb-ram-with-windows-11-pro",
-   "first_seen": "2026-12-23",
-   "new_this_run": false,
-   "category": "server_pc"
-  },
-  {
-   "source": "MSU Surplus Store",
-   "id": "msu-7569253859376",
-   "title": "Dell Desktop i5 6th Gen 8GB RAM *No HDD*",
-   "price": 30.0,
-   "was_price": null,
-   "time_left": "buy now",
-   "hours_left": null,
-   "location": "East Lansing, MI",
-   "url": "https://msusurplusstore.com/products/dell-desktop-i5-6th-gen-8gb-ram-no-hdd",
    "first_seen": "2026-12-23",
    "new_this_run": false,
    "category": "server_pc"
@@ -935,8 +921,8 @@
    "id": "ps-4149505",
    "title": "2009 Ford F-150 Cab and a half",
    "price": 3000.0,
-   "time_left": "2 days 16 hours",
-   "hours_left": 64.0,
+   "time_left": "1 day 16 hours",
+   "hours_left": 40.0,
    "location": "MI",
    "url": "https://www.publicsurplus.com/sms/auction/view?auc=4149505",
    "first_seen": "2026-12-19",
@@ -1275,20 +1261,6 @@
    "hours_left": null,
    "location": "East Lansing, MI",
    "url": "https://msusurplusstore.com/products/dell-latitude-7410-i7-10th-gen-windows-11-pro-integrated-ram-1",
-   "first_seen": "2026-12-19",
-   "new_this_run": false,
-   "category": "electronics"
-  },
-  {
-   "source": "MSU Surplus Store",
-   "id": "msu-7624009121840",
-   "title": "Dell Latitude E7470 i7 6th Gen Windows 11 Pro",
-   "price": 75.0,
-   "was_price": null,
-   "time_left": "buy now",
-   "hours_left": null,
-   "location": "East Lansing, MI",
-   "url": "https://msusurplusstore.com/products/dell-latitude-e7470-i7-windows-11-pro",
    "first_seen": "2026-12-19",
    "new_this_run": false,
    "category": "electronics"
@@ -1687,20 +1659,6 @@
   },
   {
    "source": "MSU Surplus Store",
-   "id": "msu-7931607121968",
-   "title": "Dell Latitude E5450 i5 5th Gen *No HDD*",
-   "price": 20.0,
-   "was_price": null,
-   "time_left": "buy now",
-   "hours_left": null,
-   "location": "East Lansing, MI",
-   "url": "https://msusurplusstore.com/products/dell-latitude-e5450-i5-5th-gen-no-hdd",
-   "first_seen": "2026-12-15",
-   "new_this_run": false,
-   "category": "electronics"
-  },
-  {
-   "source": "MSU Surplus Store",
    "id": "msu-8018719375408",
    "title": "Dell Latitude 5480 i7 7th Gen *No HDD*",
    "price": 60.0,
@@ -1710,20 +1668,6 @@
    "location": "East Lansing, MI",
    "url": "https://msusurplusstore.com/products/dell-latitude-5480-i7-7th-gen-no-hdd",
    "first_seen": "2026-12-15",
-   "new_this_run": false,
-   "category": "electronics"
-  },
-  {
-   "source": "MSU Surplus Store",
-   "id": "msu-7935408209968",
-   "title": "Dell Latitude 5480 i5 7th Gen *No HDD*",
-   "price": 50.0,
-   "was_price": null,
-   "time_left": "buy now",
-   "hours_left": null,
-   "location": "East Lansing, MI",
-   "url": "https://msusurplusstore.com/products/dell-latitude-5480-i5-7th-gen-no-hdd",
-   "first_seen": "2026-11-17",
    "new_this_run": false,
    "category": "electronics"
   },
