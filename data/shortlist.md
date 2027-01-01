@@ -1,5 +1,5 @@
-# MI surplus shortlist — 2026-12-31T03:55+00:00 UTC
-489 candidates from 3081 Michigan listings (65 server/PC parts, listed first)
+# MI surplus shortlist — 2027-01-01T04:05+00:00 UTC
+484 candidates from 3081 Michigan listings (63 server/PC parts, listed first)
 
 - **Dell Compellent SC9000 SAN Controller 2x Xeon E5-2667 v3 0F4YMD Cache** — $300 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/dell-compellent-sc9000-san-controller-2x-xeon-e5-2667-v3-0f4ymd-cache
@@ -87,10 +87,6 @@
   https://msusurplusstore.com/products/dell-poweredge-r320-server-12-no-hdd-no-ram
 - **Kingston 32GB 2Rx4 PC4-2666V-RB2-12 DDR4 Registered RAM** — $145 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/kingston-32gb-2rx4-pc4-2666v-rb2-12-ddr4-registered-ram
-- **Dell PowerEdge R630 Server #13** — $175 — buy now — server_pc — MSU Surplus Store
-  https://msusurplusstore.com/products/dell-poweredge-r630-server-13
-- **Dell PowerEdge R630 Server #14** — $175 — buy now — server_pc — MSU Surplus Store
-  https://msusurplusstore.com/products/dell-poweredge-r630-server-14
 - **Dell PowerEdge R330 Server #10** — $100 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/dell-poweredge-r330-server-12
 - **Dell Desktop (MFF) i5 12th Gen 16GB RAM with Windows 11 Pro** — $325 — buy now — server_pc — MSU Surplus Store
@@ -131,8 +127,10 @@
   https://msusurplusstore.com/products/nvidia-quadro-p400-2gb-gddr5-pcie-video-graphics-card-low-profile
 - **Dell Desktop (MFF) i5 9th Gen 16GB RAM with Windows 11 Pro with Wireless** — $175 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/dell-desktop-mff-i5-9th-gen-16gb-ram-with-windows-11-pro-with-wireless
-- **2009 Ford F-150 Cab and a half** — $3,000 — 1 day 16 hours — vehicles — Public Surplus
+- **2009 Ford F-150 Cab and a half** — $3,250 — 15 hours 54 mins — vehicles — Public Surplus
   https://www.publicsurplus.com/sms/auction/view?auc=4149505
+- **Fuel Pump Meter** — $50 — 3 days 17 hours — tools_equipment — Public Surplus
+  https://www.publicsurplus.com/sms/auction/view?auc=4144149
 - **Challenger MR6 6,000-lb Mid-Rise Portable Lift** — $700 — n/a — tools_equipment — Municibid
   https://municibid.com/listing/86220777/challenger-mr6-6-000-lb-mid-rise-portable-lift
 - **Dell Compellent SC400 2U 12-Bay 3.5" 12Gb SAS Expansion Enclosure** — $600 — buy now — electronics — MSU Surplus Store
@@ -161,8 +159,6 @@
   https://msusurplusstore.com/products/dell-latitude-5580-i5-7th-8gb-ddr4-ram-no-hdd
 - **Dell Latitude 7480 i7 7th Gen Windows 11 Pro *No HDD*** — $50 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/dell-latitude-7480-i7-7th-gen-windows-11-pro-missing-keys
-- **Dell Latitude E7450 i5 5th Gen *No HDD No OS*** — $25 — buy now — electronics — MSU Surplus Store
-  https://msusurplusstore.com/products/dell-latitude-e7450-i5-5th-gen-no-hdd
 - **Juniper EX4550-32F-AFO Ethernet Switch #6 *New and Sealed*** — $500 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/juniper-ex4550-32f-afo-ethernet-switch-6-new-and-sealed-copy
 - **Juniper EX4550-32F-AFO Ethernet Switch #5 *New and Sealed*** — $500 — buy now — electronics — MSU Surplus Store
@@ -373,8 +369,6 @@
   https://msusurplusstore.com/products/dell-latitude-3310-2-in-1-i5-8th-gen-windows-pro
 - **Apple iPad 5th Gen 32GB 9.7" Wifi + Cellular A1823** — $65 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/apple-ipad-5th-gen-32gb-9-7-wifi-cellular-a1823
-- **Apple iPad Pro 2nd Gen 64GB 10.5" WiFi Only Black A1701** — $160 — buy now — electronics — MSU Surplus Store
-  https://msusurplusstore.com/products/apple-ipad-pro-2nd-gen-64gb-10-5-wifi-only-black-a1701
 - **Dell Precision 5560 i7 11th Gen Windows 11 Pro** — $350 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/dell-precision-5560-i7-11th-gen-windows-11-pro
 - **Dell Latitude 3520 i7 11th Gen Windows 11 Pro** — $350 — buy now — electronics — MSU Surplus Store
@@ -707,8 +701,6 @@
   https://msusurplusstore.com/products/dell-latitude-7400-i7-windows-11-pro-1
 - **Raxxess 19" Inch Server Security Cover *New*** — $10 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/raxxess-19-inch-server-security-cover-new
-- **Vintage Sony Video Camera DXC-2000A** — $150 — buy now — electronics — MSU Surplus Store
-  https://msusurplusstore.com/products/vintage-sony-video-camera-dxc-2000a
 - **StarTech 4 Port VGA Video Audio Switch with RS232 Control** — $20 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/startech-4-port-vga-video-audio-switch-with-rs232-control
 - **Dell Latitude 5520 i5 11th Gen Windows 11 Pro *Poor Battery Health*** — $325 — buy now — electronics — MSU Surplus Store
@@ -773,8 +765,6 @@
   https://msusurplusstore.com/products/dell-yj266-3-5-inch-internal-hard-drive-caddy-copy
 - **Dell H7283 3.5-inch Internal Hard Drive Caddy** — $5 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/dell-yj221-3-5-inch-internal-hard-drive-caddy-copy
-- **Van Eyck to Brueghel Tudor Publishing Co. 1970 HCDJ** — $9 — buy now — vehicles — MSU Surplus Store
-  https://msusurplusstore.com/products/van-eyck-to-brueghel-tudor-publishing-co-1970-hcdj
 - **Dell Sunix PCIe Serial and Parallel Expansion Multi I/O Card** — $10 — buy now — electronics — MSU Surplus Store
   https://msusurplusstore.com/products/dell-broadcom-netxtreme-5722-single-port-gigabit-ethernet-pci-express-x1-network-interface-card-copy
 - **Collapsible Rubber Camera Lens Hood *Unbranded*** — $20 — buy now — electronics — MSU Surplus Store

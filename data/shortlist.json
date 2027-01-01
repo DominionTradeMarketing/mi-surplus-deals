@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_utc": "2026-12-31T03:55+00:00",
+  "generated_utc": "2027-01-01T04:05+00:00",
   "total_listings": 3081,
-  "shortlist_count": 489,
-  "server_pc_count": 65
+  "shortlist_count": 484,
+  "server_pc_count": 63
  },
  "items": [
   {
@@ -610,34 +610,6 @@
   },
   {
    "source": "MSU Surplus Store",
-   "id": "msu-10300883730480",
-   "title": "Dell PowerEdge R630 Server #13",
-   "price": 175.0,
-   "was_price": null,
-   "time_left": "buy now",
-   "hours_left": null,
-   "location": "East Lansing, MI",
-   "url": "https://msusurplusstore.com/products/dell-poweredge-r630-server-13",
-   "first_seen": "2026-11-15",
-   "new_this_run": false,
-   "category": "server_pc"
-  },
-  {
-   "source": "MSU Surplus Store",
-   "id": "msu-10300887892016",
-   "title": "Dell PowerEdge R630 Server #14",
-   "price": 175.0,
-   "was_price": null,
-   "time_left": "buy now",
-   "hours_left": null,
-   "location": "East Lansing, MI",
-   "url": "https://msusurplusstore.com/products/dell-poweredge-r630-server-14",
-   "first_seen": "2026-11-15",
-   "new_this_run": false,
-   "category": "server_pc"
-  },
-  {
-   "source": "MSU Surplus Store",
    "id": "msu-10298315178032",
    "title": "Dell PowerEdge R330 Server #10",
    "price": 100.0,
@@ -920,14 +892,27 @@
    "source": "Public Surplus",
    "id": "ps-4149505",
    "title": "2009 Ford F-150 Cab and a half",
-   "price": 3000.0,
-   "time_left": "1 day 16 hours",
-   "hours_left": 40.0,
+   "price": 3250.0,
+   "time_left": "15 hours 54 mins",
+   "hours_left": 15.9,
    "location": "MI",
    "url": "https://www.publicsurplus.com/sms/auction/view?auc=4149505",
    "first_seen": "2026-12-19",
    "new_this_run": false,
    "category": "vehicles"
+  },
+  {
+   "source": "Public Surplus",
+   "id": "ps-4144149",
+   "title": "Fuel Pump Meter",
+   "price": 50.0,
+   "time_left": "3 days 17 hours",
+   "hours_left": 89.0,
+   "location": "MI",
+   "url": "https://www.publicsurplus.com/sms/auction/view?auc=4144149",
+   "first_seen": "2026-12-22",
+   "new_this_run": false,
+   "category": "tools_equipment"
   },
   {
    "source": "Municibid",
@@ -1122,20 +1107,6 @@
    "location": "East Lansing, MI",
    "url": "https://msusurplusstore.com/products/dell-latitude-7480-i7-7th-gen-windows-11-pro-missing-keys",
    "first_seen": "2026-12-23",
-   "new_this_run": false,
-   "category": "electronics"
-  },
-  {
-   "source": "MSU Surplus Store",
-   "id": "msu-7907896524848",
-   "title": "Dell Latitude E7450 i5 5th Gen *No HDD No OS*",
-   "price": 25.0,
-   "was_price": null,
-   "time_left": "buy now",
-   "hours_left": null,
-   "location": "East Lansing, MI",
-   "url": "https://msusurplusstore.com/products/dell-latitude-e7450-i5-5th-gen-no-hdd",
-   "first_seen": "2026-12-01",
    "new_this_run": false,
    "category": "electronics"
   },
@@ -2605,20 +2576,6 @@
    "hours_left": null,
    "location": "East Lansing, MI",
    "url": "https://msusurplusstore.com/products/apple-ipad-5th-gen-32gb-9-7-wifi-cellular-a1823",
-   "first_seen": "2026-11-17",
-   "new_this_run": false,
-   "category": "electronics"
-  },
-  {
-   "source": "MSU Surplus Store",
-   "id": "msu-10380002492464",
-   "title": "Apple iPad Pro 2nd Gen 64GB 10.5\" WiFi Only Black A1701",
-   "price": 160.0,
-   "was_price": null,
-   "time_left": "buy now",
-   "hours_left": null,
-   "location": "East Lansing, MI",
-   "url": "https://msusurplusstore.com/products/apple-ipad-pro-2nd-gen-64gb-10-5-wifi-only-black-a1701",
    "first_seen": "2026-11-17",
    "new_this_run": false,
    "category": "electronics"
@@ -4949,20 +4906,6 @@
   },
   {
    "source": "MSU Surplus Store",
-   "id": "msu-8053227159600",
-   "title": "Vintage Sony Video Camera DXC-2000A",
-   "price": 150.0,
-   "was_price": null,
-   "time_left": "buy now",
-   "hours_left": null,
-   "location": "East Lansing, MI",
-   "url": "https://msusurplusstore.com/products/vintage-sony-video-camera-dxc-2000a",
-   "first_seen": "2026-11-15",
-   "new_this_run": false,
-   "category": "electronics"
-  },
-  {
-   "source": "MSU Surplus Store",
    "id": "msu-8053211299888",
    "title": "StarTech 4 Port VGA Video Audio Switch with RS232 Control",
    "price": 20.0,
@@ -5408,20 +5351,6 @@
    "first_seen": "2026-11-15",
    "new_this_run": false,
    "category": "electronics"
-  },
-  {
-   "source": "MSU Surplus Store",
-   "id": "msu-8031218401328",
-   "title": "Van Eyck to Brueghel Tudor Publishing Co. 1970 HCDJ",
-   "price": 9.0,
-   "was_price": 12.0,
-   "time_left": "buy now",
-   "hours_left": null,
-   "location": "East Lansing, MI",
-   "url": "https://msusurplusstore.com/products/van-eyck-to-brueghel-tudor-publishing-co-1970-hcdj",
-   "first_seen": "2026-11-15",
-   "new_this_run": false,
-   "category": "vehicles"
   },
   {
    "source": "MSU Surplus Store",
