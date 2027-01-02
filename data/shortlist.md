@@ -1,5 +1,5 @@
-# MI surplus shortlist — 2027-01-01T04:05+00:00 UTC
-484 candidates from 3081 Michigan listings (63 server/PC parts, listed first)
+# MI surplus shortlist — 2027-01-02T03:43+00:00 UTC
+483 candidates from 3077 Michigan listings (63 server/PC parts, listed first)
 
 - **Dell Compellent SC9000 SAN Controller 2x Xeon E5-2667 v3 0F4YMD Cache** — $300 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/dell-compellent-sc9000-san-controller-2x-xeon-e5-2667-v3-0f4ymd-cache
@@ -127,9 +127,7 @@
   https://msusurplusstore.com/products/nvidia-quadro-p400-2gb-gddr5-pcie-video-graphics-card-low-profile
 - **Dell Desktop (MFF) i5 9th Gen 16GB RAM with Windows 11 Pro with Wireless** — $175 — buy now — server_pc — MSU Surplus Store
   https://msusurplusstore.com/products/dell-desktop-mff-i5-9th-gen-16gb-ram-with-windows-11-pro-with-wireless
-- **2009 Ford F-150 Cab and a half** — $3,250 — 15 hours 54 mins — vehicles — Public Surplus
-  https://www.publicsurplus.com/sms/auction/view?auc=4149505
-- **Fuel Pump Meter** — $50 — 3 days 17 hours — tools_equipment — Public Surplus
+- **Fuel Pump Meter** — $50 — 2 days 18 hours — tools_equipment — Public Surplus
   https://www.publicsurplus.com/sms/auction/view?auc=4144149
 - **Challenger MR6 6,000-lb Mid-Rise Portable Lift** — $700 — n/a — tools_equipment — Municibid
   https://municibid.com/listing/86220777/challenger-mr6-6-000-lb-mid-rise-portable-lift

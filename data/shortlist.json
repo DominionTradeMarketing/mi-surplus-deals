@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_utc": "2027-01-01T04:05+00:00",
-  "total_listings": 3081,
-  "shortlist_count": 484,
+  "generated_utc": "2027-01-02T03:43+00:00",
+  "total_listings": 3077,
+  "shortlist_count": 483,
   "server_pc_count": 63
  },
  "items": [
@@ -890,24 +890,11 @@
   },
   {
    "source": "Public Surplus",
-   "id": "ps-4149505",
-   "title": "2009 Ford F-150 Cab and a half",
-   "price": 3250.0,
-   "time_left": "15 hours 54 mins",
-   "hours_left": 15.9,
-   "location": "MI",
-   "url": "https://www.publicsurplus.com/sms/auction/view?auc=4149505",
-   "first_seen": "2026-12-19",
-   "new_this_run": false,
-   "category": "vehicles"
-  },
-  {
-   "source": "Public Surplus",
    "id": "ps-4144149",
    "title": "Fuel Pump Meter",
    "price": 50.0,
-   "time_left": "3 days 17 hours",
-   "hours_left": 89.0,
+   "time_left": "2 days 18 hours",
+   "hours_left": 66.0,
    "location": "MI",
    "url": "https://www.publicsurplus.com/sms/auction/view?auc=4144149",
    "first_seen": "2026-12-22",
